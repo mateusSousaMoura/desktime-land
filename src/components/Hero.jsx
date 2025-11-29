@@ -1,0 +1,67 @@
+import React from 'react';
+
+const Hero = () => {
+    return (
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <div class="hero-text fade-in-up">
+                    <h1>
+                        Produtividade <span class="text-secondary">Redefinida</span>
+                        pela <span class="text-primary">Inteligência Artificial</span>
+                    </h1>
+                    <p>
+                        Monitoramento ético, análise comportamental e insights preditivos para elevar a performance da sua
+                        equipe ao próximo nível.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#planos" class="btn btn-primary">Assinar Agora</a>
+                        <a href="#demo" class="btn btn-outline">Ver Demonstração</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-up" style={{ transitionDelay: '0.2s' }}>
+                    <div class="tech-orb"></div>
+                    {/* 3D/Futuristic Illustration Placeholder using CSS */}
+                    <div
+                        style={{ position: 'relative', width: '100%', height: '400px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <div
+                            style={{ width: '300px', height: '180px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(0,245,233,0.3)', borderRadius: '10px', backdropFilter: 'blur(10px)', transform: 'rotateY(-20deg) rotateX(10deg)', position: 'absolute', zIndex: 2, boxShadow: '0 20px 50px rgba(0,0,0,0.5)' }}>
+                            {/* Fake UI */}
+                            <div
+                                style={{ padding: '15px', borderBottom: '1px solid rgba(255,255,255,0.1)', display: 'flex', gap: '10px' }}>
+                                <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ff5f56' }}></div>
+                                <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ffbd2e' }}></div>
+                                <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#27c93f' }}></div>
+                            </div>
+                            <div style={{ padding: '20px' }}>
+                                <div
+                                    style={{ height: '8px', width: '60%', background: 'rgba(255,255,255,0.1)', borderRadius: '4px', marginBottom: '10px' }}>
+                                </div>
+                                <div
+                                    style={{ height: '8px', width: '80%', background: 'rgba(255,255,255,0.1)', borderRadius: '4px', marginBottom: '10px' }}>
+                                </div>
+                                <div style={{ display: 'flex', gap: '10px', marginTop: '20px' }}>
+                                    <div
+                                        style={{ height: '60px', flex: 1, background: 'linear-gradient(to top, rgba(0,245,233,0.2), transparent)', borderBottom: '2px solid var(--color-secondary)' }}>
+                                    </div>
+                                    <div
+                                        style={{ height: '40px', flex: 1, background: 'linear-gradient(to top, rgba(255,140,66,0.2), transparent)', borderBottom: '2px solid var(--color-primary)' }}>
+                                    </div>
+                                    <div
+                                        style={{ height: '70px', flex: 1, background: 'linear-gradient(to top, rgba(0,245,233,0.2), transparent)', borderBottom: '2px solid var(--color-secondary)' }}>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            style={{ width: '280px', height: '160px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,140,66,0.3)', borderRadius: '10px', position: 'absolute', transform: 'translate(40px, 40px) rotateY(-20deg) rotateX(10deg)', zIndex: 1 }}>
+                        </div>
+                    </div>
+                    <div class="tech-grid"></div>
+                </div>
+            </div>
+        </section>
+    );
+};
+
+export default Hero;
