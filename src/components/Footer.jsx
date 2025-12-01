@@ -6,7 +6,7 @@ const Footer = () => {
             <div class="container">
                 <div class="footer-content">
                     <div class="logo" style={{ fontWeight: 700, fontSize: '1.5rem', color: '#fff' }}>
-                        AI<span style={{ color: 'var(--color-primary)' }}>Monitor</span>
+                        <span style={{ color: 'var(--color-primary)' }}>Desk</span>Time
                     </div>
                     <div class="footer-links">
                         <a href="#">Sobre</a>
@@ -16,7 +16,7 @@ const Footer = () => {
                     </div>
                 </div>
                 <div class="copyright">
-                    &copy; 2025 AIMonitor. Todos os direitos reservados.
+                    &copy; 2025 DeskTime. Todos os direitos reservados.
                 </div>
             </div>
         </footer>

@@ -7,8 +7,8 @@ const Hero = () => {
             <div class="container hero-content">
                 <div class="hero-text fade-in-up">
                     <h1>
-                        Produtividade <span class="text-secondary">Redefinida</span>
-                        pela <span class="text-primary">Inteligência Artificial</span>
+                        <span class="text-primary">DeskTime</span> — Produtividade <span class="text-secondary">Redefinida</span>
+                        pela Inteligência Artificial
                     </h1>
                     <p>
                         Monitoramento ético, análise comportamental e insights preditivos para elevar a performance da sua
