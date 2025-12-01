@@ -1,26 +1,32 @@
 import React from 'react';
 
 const Hero = () => {
+    const handleScrollDown = () => {
+        window.scrollTo({
+            top: window.innerHeight,
+            behavior: 'smooth'
+        });
+    };
+
     return (
-        <section class="hero">
-            <div class="hero-bg"></div>
-            <div class="container hero-content">
-                <div class="hero-text fade-in-up">
+        <section className="hero">
+            <div className="hero-bg"></div>
+            <div className="container hero-content">
+                <div className="hero-text fade-in-up">
                     <h1>
-                        <span class="text-primary">DeskTime</span> — Produtividade <span class="text-secondary">Redefinida</span>
-                        pela Inteligência Artificial
+                        <span className="text-primary">DeskTime</span> Monitoramento <span className="text-secondary">Inteligente</span>
                     </h1>
                     <p>
-                        Monitoramento ético, análise comportamental e insights preditivos para elevar a performance da sua
-                        equipe ao próximo nível.
+                        A solução completa para acompanhar a produtividade da sua equipe em tempo real. 
+                        Configure em minutos, monitore com inteligência e tome decisões baseadas em dados.
                     </p>
-                    <div class="hero-cta">
-                        <a href="#planos" class="btn btn-primary">Assinar Agora</a>
-                        <a href="#demo" class="btn btn-outline">Ver Demonstração</a>
+                    <div className="hero-cta">
+                        <a href="#planos" className="btn btn-primary">Assinar</a>
+                        <button onClick={handleScrollDown} className="btn btn-outline">Ver Detalhes</button>
                     </div>
                 </div>
-                <div class="hero-visual fade-in-up" style={{ transitionDelay: '0.2s' }}>
-                    <div class="tech-orb"></div>
+                <div className="hero-visual fade-in-up" style={{ transitionDelay: '0.2s' }}>
+                    <div className="tech-orb"></div>
                     {/* 3D/Futuristic Illustration Placeholder using CSS */}
                     <div
                         style={{ position: 'relative', width: '100%', height: '400px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -57,7 +63,7 @@ const Hero = () => {
                             style={{ width: '280px', height: '160px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,140,66,0.3)', borderRadius: '10px', position: 'absolute', transform: 'translate(40px, 40px) rotateY(-20deg) rotateX(10deg)', zIndex: 1 }}>
                         </div>
                     </div>
-                    <div class="tech-grid"></div>
+                    <div className="tech-grid"></div>
                 </div>
             </div>
         </section>

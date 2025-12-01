@@ -113,6 +113,12 @@ img {
     cursor: pointer;
     transition: var(--transition-fast);
     border: 2px solid transparent;
+    font-family: var(--font-main);
+    text-decoration: none;
+}
+
+button.btn {
+    background: transparent;
 }
 
 .btn-primary {
@@ -191,8 +197,9 @@ section {
 }
 
 .hero-text h1 {
-    font-size: 3.5rem;
+    font-size: 2.5rem;
     margin-bottom: var(--spacing-md);
+    line-height: 1.2;
 }
 
 .hero-text h1 span {
@@ -273,7 +280,7 @@ section {
     }
 
     .hero-text h1 {
-        font-size: 2.5rem;
+        font-size: 2rem;
     }
 }
 
