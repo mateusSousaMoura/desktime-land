@@ -138,21 +138,21 @@ const Pillars = () => {
                                     <div className="score-slider">
                                         <div className="score-fill productive"></div>
                                     </div>
-                                    <span className="score-label productive">+100</span>
+                                    <span className="score-label productive">100</span>
                                 </div>
                                 <div className="app-score">
                                     <span className="app-name">YouTube</span>
                                     <div className="score-slider">
                                         <div className="score-fill neutral"></div>
                                     </div>
-                                    <span className="score-label neutral">+50</span>
+                                    <span className="score-label neutral">50</span>
                                 </div>
                                 <div className="app-score">
                                     <span className="app-name">Pinterest</span>
                                     <div className="score-slider">
                                         <div className="score-fill unproductive"></div>
                                     </div>
-                                    <span className="score-label unproductive">-30</span>
+                                    <span className="score-label unproductive">150</span>
                                 </div>
                             </div>
                         </div>
