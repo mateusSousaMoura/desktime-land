@@ -878,6 +878,88 @@ footer {
 }
 
 // ============================================
+// LANGUAGE SELECTOR
+// ============================================
+.language-selector {
+    position: relative;
+
+    .language-dropdown {
+        position: relative;
+    }
+
+    .language-button {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        color: var(--color-text);
+        cursor: pointer;
+        transition: var(--transition-fast);
+        font-size: 0.9rem;
+
+        &:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--color-secondary);
+        }
+    }
+
+    .language-menu {
+        position: absolute;
+        top: calc(100% + 8px);
+        right: 0;
+        background: var(--color-bg-secondary);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        padding: 4px;
+        min-width: 120px;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: var(--transition-fast);
+        z-index: 1000;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+        &.open {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+    }
+
+    .language-option {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        padding: 8px 12px;
+        background: transparent;
+        border: none;
+        border-radius: 6px;
+        color: var(--color-text);
+        cursor: pointer;
+        transition: var(--transition-fast);
+        font-size: 0.9rem;
+        text-align: left;
+
+        &:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        &.active {
+            background: rgba(0, 245, 233, 0.1);
+            color: var(--color-secondary);
+        }
+
+        .language-flag {
+            font-size: 1.2rem;
+        }
+    }
+}
+
+// ============================================
 // RESPONSIVE
 // ============================================
 @media (max-width: 768px) {

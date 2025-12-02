@@ -1,13 +1,16 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { FaFeatherAlt, FaBolt, FaSlidersH, FaLink, FaChartLine, FaCogs } from 'react-icons/fa';
 
 const Pillars = () => {
+    const { t } = useTranslation();
+
     return (
         <section id="pilares" className="pillars">
             <div className="container">
                 <div className="section-header fade-in-up">
-                    <h2>Os <span className="text-secondary">Três Pilares</span> do DeskTime</h2>
-                    <p>Uma solução completa construída sobre fundamentos sólidos</p>
+                    <h2>{t('pillars.title')}</h2>
+                    <p>{t('pillars.subtitle')}</p>
                 </div>
 
                 <div className="pillars-container">
@@ -19,21 +22,21 @@ const Pillars = () => {
                             </div>
                             <div className="pillar-number">01</div>
                         </div>
-                        <h3>Simplicidade</h3>
-                        <p className="pillar-tagline">Zero complicação, máxima eficiência</p>
+                        <h3>{t('pillars.simplicity.title')}</h3>
+                        <p className="pillar-tagline">{t('pillars.simplicity.tagline')}</p>
                         <div className="pillar-content">
                             <div className="pillar-feature">
                                 <FaLink className="feature-icon" />
                                 <div>
-                                    <h4>Configuração em Segundos</h4>
-                                    <p>Aplicação ultra-leve com download e configurações mínimas para o colaborador. Nada de processos burocráticos.</p>
+                                    <h4>{t('pillars.simplicity.setup.title')}</h4>
+                                    <p>{t('pillars.simplicity.setup.description')}</p>
                                 </div>
                             </div>
                             <div className="pillar-feature">
                                 <FaCogs className="feature-icon" />
                                 <div>
-                                    <h4>Link Único por Colaborador</h4>
-                                    <p>O gestor gera um link exclusivo, o colaborador acessa e pronto — já está sendo monitorado. Simples assim.</p>
+                                    <h4>{t('pillars.simplicity.link.title')}</h4>
+                                    <p>{t('pillars.simplicity.link.description')}</p>
                                 </div>
                             </div>
                         </div>
@@ -41,17 +44,17 @@ const Pillars = () => {
                             <div className="link-demo">
                                 <div className="link-step">
                                     <span className="step-number">1</span>
-                                    <span>Gestor gera link</span>
+                                    <span>{t('pillars.simplicity.steps.step1')}</span>
                                 </div>
                                 <div className="link-arrow">→</div>
                                 <div className="link-step">
                                     <span className="step-number">2</span>
-                                    <span>Colaborador acessa</span>
+                                    <span>{t('pillars.simplicity.steps.step2')}</span>
                                 </div>
                                 <div className="link-arrow">→</div>
                                 <div className="link-step active">
                                     <span className="step-number">✓</span>
-                                    <span>Monitorando!</span>
+                                    <span>{t('pillars.simplicity.steps.step3')}</span>
                                 </div>
                             </div>
                         </div>
@@ -65,41 +68,41 @@ const Pillars = () => {
                             </div>
                             <div className="pillar-number">02</div>
                         </div>
-                        <h3>Velocidade</h3>
-                        <p className="pillar-tagline">Dados em tempo real, decisões instantâneas</p>
+                        <h3>{t('pillars.speed.title')}</h3>
+                        <p className="pillar-tagline">{t('pillars.speed.tagline')}</p>
                         <div className="pillar-content">
                             <div className="pillar-feature">
                                 <FaChartLine className="feature-icon" />
                                 <div>
-                                    <h4>Métricas ao Vivo</h4>
-                                    <p>Todas as métricas de produtividade são atualizadas em tempo real. Acompanhe o desempenho da sua equipe no momento em que acontece.</p>
+                                    <h4>{t('pillars.speed.metrics.title')}</h4>
+                                    <p>{t('pillars.speed.metrics.description')}</p>
                                 </div>
                             </div>
                             <div className="pillar-feature">
                                 <FaBolt className="feature-icon" />
                                 <div>
-                                    <h4>Alertas Instantâneos</h4>
-                                    <p>Receba notificações imediatamente quando algo precisa da sua atenção. Sem delays, sem surpresas no fim do dia.</p>
+                                    <h4>{t('pillars.speed.alerts.title')}</h4>
+                                    <p>{t('pillars.speed.alerts.description')}</p>
                                 </div>
                             </div>
                         </div>
                         <div className="pillar-visual velocidade-visual">
                             <div className="realtime-demo">
                                 <div className="metric-bar">
-                                    <span className="metric-label">Produtividade</span>
+                                    <span className="metric-label">{t('pillars.speed.labels.productivity')}</span>
                                     <div className="metric-fill" style={{ width: '87%' }}>
                                         <span className="metric-value">87%</span>
                                     </div>
                                 </div>
                                 <div className="metric-bar">
-                                    <span className="metric-label">Foco</span>
+                                    <span className="metric-label">{t('pillars.speed.labels.focus')}</span>
                                     <div className="metric-fill secondary" style={{ width: '72%' }}>
                                         <span className="metric-value">72%</span>
                                     </div>
                                 </div>
                                 <div className="live-indicator">
                                     <span className="live-dot"></span>
-                                    <span>Atualizando em tempo real</span>
+                                    <span>{t('pillars.speed.labels.updating')}</span>
                                 </div>
                             </div>
                         </div>
@@ -113,21 +116,21 @@ const Pillars = () => {
                             </div>
                             <div className="pillar-number">03</div>
                         </div>
-                        <h3>Adaptabilidade</h3>
-                        <p className="pillar-tagline">Flexível como sua empresa precisa</p>
+                        <h3>{t('pillars.adaptability.title')}</h3>
+                        <p className="pillar-tagline">{t('pillars.adaptability.tagline')}</p>
                         <div className="pillar-content">
                             <div className="pillar-feature">
                                 <FaSlidersH className="feature-icon" />
                                 <div>
-                                    <h4>Alertas Personalizados</h4>
-                                    <p>Configure alertas específicos para cada equipe ou colaborador. Defina os gatilhos que fazem sentido para o seu negócio.</p>
+                                    <h4>{t('pillars.adaptability.alerts.title')}</h4>
+                                    <p>{t('pillars.adaptability.alerts.description')}</p>
                                 </div>
                             </div>
                             <div className="pillar-feature">
                                 <FaCogs className="feature-icon" />
                                 <div>
-                                    <h4>Pontuação por Aplicativo</h4>
-                                    <p>Defina pontuações para cada aplicativo baseado nas demandas dos seus colaboradores. O Pinterest pode ser produtivo para seu Designer mas não para seu Dev.</p>
+                                    <h4>{t('pillars.adaptability.scoring.title')}</h4>
+                                    <p>{t('pillars.adaptability.scoring.description')}</p>
                                 </div>
                             </div>
                         </div>
@@ -164,4 +167,3 @@ const Pillars = () => {
 };
 
 export default Pillars;
-

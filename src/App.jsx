@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import CyberpunkLines from './components/CyberpunkLines';
+import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Pillars from './components/Pillars';
 import Pricing from './components/Pricing';
@@ -34,6 +35,7 @@ function App() {
     return (
         <>
             <CyberpunkLines />
+            <Navbar />
             <Hero />
             <Pillars />
             <Pricing />

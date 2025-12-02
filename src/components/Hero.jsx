@@ -1,6 +1,9 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const Hero = () => {
+    const { t } = useTranslation();
+    
     const handleScrollDown = () => {
         window.scrollTo({
             top: window.innerHeight,
@@ -14,15 +17,24 @@ const Hero = () => {
             <div className="container hero-content">
                 <div className="hero-text fade-in-up">
                     <h1>
-                        <span className="text-primary">DeskTime</span> Monitoramento <span className="text-secondary">Inteligente</span>
+                        <span className="text-primary">DeskTime</span> {(() => {
+                            const title = t('hero.title').replace('DeskTime ', '');
+                            const words = title.split(' ');
+                            const lastWord = words[words.length - 1];
+                            const rest = words.slice(0, -1).join(' ');
+                            return (
+                                <>
+                                    {rest} <span className="text-secondary">{lastWord}</span>
+                                </>
+                            );
+                        })()}
                     </h1>
                     <p>
-                        A solução completa para acompanhar a produtividade da sua equipe em tempo real. 
-                        Configure em minutos, monitore com inteligência e tome decisões baseadas em dados.
+                        {t('hero.subtitle')}
                     </p>
                     <div className="hero-cta">
-                        <a href="#planos" className="btn btn-primary">Assinar</a>
-                        <button onClick={handleScrollDown} className="btn btn-outline">Ver Detalhes</button>
+                        <a href="#planos" className="btn btn-primary">{t('hero.ctaSubscribe')}</a>
+                        <button onClick={handleScrollDown} className="btn btn-outline">{t('hero.ctaDetails')}</button>
                     </div>
                 </div>
                 <div className="hero-visual fade-in-up" style={{ transitionDelay: '0.2s' }}>

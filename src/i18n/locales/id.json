@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "title": "DeskTime Pemantauan Cerdas",
+    "subtitle": "Solusi lengkap untuk melacak produktivitas tim Anda secara real-time. Siapkan dalam hitungan menit, pantau dengan cerdas, dan ambil keputusan berbasis data.",
+    "ctaSubscribe": "Berlangganan",
+    "ctaDetails": "Lihat Detail"
+  },
+  "navbar": {
+    "benefits": "Manfaat",
+    "howItWorks": "Cara Kerja",
+    "plans": "Paket",
+    "login": "Masuk"
+  },
+  "pillars": {
+    "title": "Tiga Pilar DeskTime",
+    "subtitle": "Solusi lengkap yang dibangun di atas fondasi yang solid",
+    "simplicity": {
+      "title": "Kesederhanaan",
+      "tagline": "Tanpa komplikasi, efisiensi maksimal",
+      "setup": {
+        "title": "Pengaturan dalam Detik",
+        "description": "Aplikasi ultra-ringan dengan unduhan dan konfigurasi minimal untuk karyawan. Tanpa proses birokratis."
+      },
+      "link": {
+        "title": "Tautan Unik per Karyawan",
+        "description": "Manajer menghasilkan tautan eksklusif, karyawan mengaksesnya dan selesai — sudah dipantau. Sesederhana itu."
+      },
+      "steps": {
+        "step1": "Manajer menghasilkan tautan",
+        "step2": "Karyawan mengakses",
+        "step3": "Memantau!"
+      }
+    },
+    "speed": {
+      "title": "Kecepatan",
+      "tagline": "Data real-time, keputusan instan",
+      "metrics": {
+        "title": "Metrik Langsung",
+        "description": "Semua metrik produktivitas diperbarui secara real-time. Lacak kinerja tim Anda saat terjadi."
+      },
+      "alerts": {
+        "title": "Peringatan Instan",
+        "description": "Terima notifikasi segera ketika sesuatu membutuhkan perhatian Anda. Tanpa penundaan, tanpa kejutan di akhir hari."
+      },
+      "labels": {
+        "productivity": "Produktivitas",
+        "focus": "Fokus",
+        "updating": "Memperbarui secara real-time"
+      }
+    },
+    "adaptability": {
+      "title": "Adaptabilitas",
+      "tagline": "Fleksibel sesuai kebutuhan perusahaan Anda",
+      "alerts": {
+        "title": "Peringatan Kustom",
+        "description": "Konfigurasikan peringatan khusus untuk setiap tim atau karyawan. Tentukan pemicu yang masuk akal untuk bisnis Anda."
+      },
+      "scoring": {
+        "title": "Skor per Aplikasi",
+        "description": "Tentukan skor untuk setiap aplikasi berdasarkan kebutuhan karyawan Anda. Pinterest bisa produktif untuk Desainer Anda tetapi tidak untuk Dev Anda."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Bayar Hanya Untuk Yang Anda Gunakan",
+    "subtitle": "Tanpa paket tetap, tanpa kejutan. Anda membayar seiring tim Anda berkembang.",
+    "model": "Model Pay-Per-Use",
+    "modelSubtitle": "Fleksibilitas total untuk perusahaan Anda",
+    "price": "2,90",
+    "currency": "Rp",
+    "period": "/karyawan/bulan",
+    "note": "Penagihan bulanan berdasarkan penggunaan aktual",
+    "featuresTitle": "Semua termasuk, tanpa biaya tersembunyi:",
+    "features": {
+      "monitoring": "Pemantauan aktivitas lengkap",
+      "dashboard": "Dashboard real-time",
+      "alerts": "Peringatan kustom tanpa batas",
+      "scoring": "Konfigurasi skor per app",
+      "reports": "Laporan detail",
+      "support": "Dukungan prioritas",
+      "unlimited": "Tanpa batas karyawan",
+      "cancel": "Batalkan kapan saja"
+    },
+    "examplesTitle": "Contoh biaya bulanan:",
+    "examples": {
+      "collaborators": "karyawan",
+      "perMonth": "/bulan"
+    },
+    "cta": "Mulai Sekarang",
+    "guarantee": "Coba gratis selama 14 hari. Tanpa kartu kredit."
+  },
+  "footer": {
+    "about": "Tentang",
+    "privacy": "Privasi",
+    "terms": "Syarat",
+    "contact": "Kontak",
+    "copyright": "© 2025 DeskTime. Hak cipta dilindungi."
+  }
+}
+

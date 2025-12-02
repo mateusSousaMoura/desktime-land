@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "title": "DeskTime Monitoreo Inteligente",
+    "subtitle": "La solución completa para seguir la productividad de tu equipo en tiempo real. Configura en minutos, monitorea con inteligencia y toma decisiones basadas en datos.",
+    "ctaSubscribe": "Suscribirse",
+    "ctaDetails": "Ver Detalles"
+  },
+  "navbar": {
+    "benefits": "Beneficios",
+    "howItWorks": "Cómo Funciona",
+    "plans": "Planes",
+    "login": "Iniciar Sesión"
+  },
+  "pillars": {
+    "title": "Los Tres Pilares de DeskTime",
+    "subtitle": "Una solución completa construida sobre fundamentos sólidos",
+    "simplicity": {
+      "title": "Simplicidad",
+      "tagline": "Cero complicación, máxima eficiencia",
+      "setup": {
+        "title": "Configuración en Segundos",
+        "description": "Aplicación ultra ligera con descarga y configuración mínima para el colaborador. Sin procesos burocráticos."
+      },
+      "link": {
+        "title": "Enlace Único por Colaborador",
+        "description": "El gestor genera un enlace exclusivo, el colaborador lo accede y listo — ya está siendo monitoreado. Así de simple."
+      },
+      "steps": {
+        "step1": "Gestor genera enlace",
+        "step2": "Colaborador accede",
+        "step3": "¡Monitoreando!"
+      }
+    },
+    "speed": {
+      "title": "Velocidad",
+      "tagline": "Datos en tiempo real, decisiones instantáneas",
+      "metrics": {
+        "title": "Métricas en Vivo",
+        "description": "Todas las métricas de productividad se actualizan en tiempo real. Acompaña el rendimiento de tu equipo en el momento que sucede."
+      },
+      "alerts": {
+        "title": "Alertas Instantáneas",
+        "description": "Recibe notificaciones inmediatamente cuando algo necesita tu atención. Sin retrasos, sin sorpresas al final del día."
+      },
+      "labels": {
+        "productivity": "Productividad",
+        "focus": "Enfoque",
+        "updating": "Actualizando en tiempo real"
+      }
+    },
+    "adaptability": {
+      "title": "Adaptabilidad",
+      "tagline": "Flexible como tu empresa necesita",
+      "alerts": {
+        "title": "Alertas Personalizadas",
+        "description": "Configura alertas específicas para cada equipo o colaborador. Define los disparadores que tienen sentido para tu negocio."
+      },
+      "scoring": {
+        "title": "Puntuación por Aplicación",
+        "description": "Define puntuaciones para cada aplicación basado en las demandas de tus colaboradores. Pinterest puede ser productivo para tu Diseñador pero no para tu Dev."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Paga Solo Por Lo Que Usas",
+    "subtitle": "Sin planes fijos, sin sorpresas. Pagas conforme tu equipo crece.",
+    "model": "Modelo Pay-Per-Use",
+    "modelSubtitle": "Flexibilidad total para tu empresa",
+    "price": "2,90",
+    "currency": "$",
+    "period": "/colaborador/mes",
+    "note": "Facturación mensual basada en uso real",
+    "featuresTitle": "Todo incluido, sin tarifas ocultas:",
+    "features": {
+      "monitoring": "Monitoreo completo de actividades",
+      "dashboard": "Dashboard en tiempo real",
+      "alerts": "Alertas personalizadas ilimitadas",
+      "scoring": "Configuración de puntuación por app",
+      "reports": "Informes detallados",
+      "support": "Soporte prioritario",
+      "unlimited": "Sin límite de colaboradores",
+      "cancel": "Cancela cuando quieras"
+    },
+    "examplesTitle": "Ejemplos de costo mensual:",
+    "examples": {
+      "collaborators": "colaboradores",
+      "perMonth": "/mes"
+    },
+    "cta": "Comenzar Ahora",
+    "guarantee": "Prueba gratis por 14 días. Sin tarjeta de crédito."
+  },
+  "footer": {
+    "about": "Acerca de",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "contact": "Contacto",
+    "copyright": "© 2025 DeskTime. Todos los derechos reservados."
+  }
+}
+

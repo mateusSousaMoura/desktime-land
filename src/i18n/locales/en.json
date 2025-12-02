@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "title": "DeskTime Intelligent Monitoring",
+    "subtitle": "The complete solution to track your team's productivity in real-time. Set up in minutes, monitor with intelligence, and make data-driven decisions.",
+    "ctaSubscribe": "Subscribe",
+    "ctaDetails": "View Details"
+  },
+  "navbar": {
+    "benefits": "Benefits",
+    "howItWorks": "How It Works",
+    "plans": "Plans",
+    "login": "Login"
+  },
+  "pillars": {
+    "title": "The Three Pillars of DeskTime",
+    "subtitle": "A complete solution built on solid foundations",
+    "simplicity": {
+      "title": "Simplicity",
+      "tagline": "Zero complication, maximum efficiency",
+      "setup": {
+        "title": "Setup in Seconds",
+        "description": "Ultra-light application with minimal download and configuration for the employee. No bureaucratic processes."
+      },
+      "link": {
+        "title": "Unique Link per Employee",
+        "description": "The manager generates an exclusive link, the employee accesses it and that's it — already being monitored. It's that simple."
+      },
+      "steps": {
+        "step1": "Manager generates link",
+        "step2": "Employee accesses",
+        "step3": "Monitoring!"
+      }
+    },
+    "speed": {
+      "title": "Speed",
+      "tagline": "Real-time data, instant decisions",
+      "metrics": {
+        "title": "Live Metrics",
+        "description": "All productivity metrics are updated in real-time. Track your team's performance as it happens."
+      },
+      "alerts": {
+        "title": "Instant Alerts",
+        "description": "Receive notifications immediately when something needs your attention. No delays, no surprises at the end of the day."
+      },
+      "labels": {
+        "productivity": "Productivity",
+        "focus": "Focus",
+        "updating": "Updating in real-time"
+      }
+    },
+    "adaptability": {
+      "title": "Adaptability",
+      "tagline": "Flexible as your company needs",
+      "alerts": {
+        "title": "Custom Alerts",
+        "description": "Configure specific alerts for each team or employee. Define triggers that make sense for your business."
+      },
+      "scoring": {
+        "title": "App Scoring",
+        "description": "Define scores for each application based on your employees' needs. Pinterest can be productive for your Designer but not for your Dev."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Pay Only For What You Use",
+    "subtitle": "No fixed plans, no surprises. You pay as your team grows.",
+    "model": "Pay-Per-Use Model",
+    "modelSubtitle": "Total flexibility for your company",
+    "price": "2.90",
+    "currency": "$",
+    "period": "/employee/month",
+    "note": "Monthly billing based on actual usage",
+    "featuresTitle": "Everything included, no hidden fees:",
+    "features": {
+      "monitoring": "Complete activity monitoring",
+      "dashboard": "Real-time dashboard",
+      "alerts": "Unlimited custom alerts",
+      "scoring": "App scoring configuration",
+      "reports": "Detailed reports",
+      "support": "Priority support",
+      "unlimited": "Unlimited employees",
+      "cancel": "Cancel anytime"
+    },
+    "examplesTitle": "Monthly cost examples:",
+    "examples": {
+      "collaborators": "employees",
+      "perMonth": "/month"
+    },
+    "cta": "Get Started",
+    "guarantee": "Try free for 14 days. No credit card required."
+  },
+  "footer": {
+    "about": "About",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "copyright": "© 2025 DeskTime. All rights reserved."
+  }
+}
+
