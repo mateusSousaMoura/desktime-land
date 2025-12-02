@@ -32,8 +32,8 @@ const Pricing = () => {
 
                         <div className="ppu-pricing">
                             <div className="ppu-price">
-                                <span className="currency">{t('pricing.currency')}</span>
-                                <span className="amount">{t('pricing.price')}</span>
+                                <span className="currency">$</span>
+                                <span className="amount">2.90</span>
                                 <span className="period">{t('pricing.period')}</span>
                             </div>
                             <p className="ppu-note">{t('pricing.note')}</p>
@@ -59,7 +59,7 @@ const Pricing = () => {
                                 {examples.map((example, index) => (
                                     <div key={index} className={`example-item ${index === 3 ? 'highlight' : ''}`}>
                                         <span className="example-users">{example.count} {t('pricing.examples.collaborators')}</span>
-                                        <span className="example-price">{t('pricing.currency')} {example.price.toLocaleString()}{t('pricing.examples.perMonth')}</span>
+                                        <span className="example-price">$ {example.price.toLocaleString()}{t('pricing.examples.perMonth')}</span>
                                     </div>
                                 ))}
                             </div>

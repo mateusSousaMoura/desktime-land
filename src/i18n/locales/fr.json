@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "title": "DeskTime Surveillance Intelligente",
+    "subtitle": "La solution complète pour suivre la productivité de votre équipe en temps réel. Configurez en quelques minutes, surveillez avec intelligence et prenez des décisions basées sur les données.",
+    "ctaSubscribe": "S'abonner",
+    "ctaDetails": "Voir les Détails"
+  },
+  "navbar": {
+    "benefits": "Avantages",
+    "howItWorks": "Comment ça Marche",
+    "plans": "Plans",
+    "login": "Connexion"
+  },
+  "pillars": {
+    "title": "Les Trois Piliers de DeskTime",
+    "subtitle": "Une solution complète construite sur des fondations solides",
+    "simplicity": {
+      "title": "Simplicité",
+      "tagline": "Zéro complication, efficacité maximale",
+      "setup": {
+        "title": "Configuration en Secondes",
+        "description": "Application ultra-légère avec téléchargement et configuration minimales pour le collaborateur. Aucun processus bureaucratique."
+      },
+      "link": {
+        "title": "Lien Unique par Collaborateur",
+        "description": "Le gestionnaire génère un lien exclusif, le collaborateur y accède et c'est tout — déjà surveillé. C'est aussi simple que ça."
+      },
+      "steps": {
+        "step1": "Gestionnaire génère le lien",
+        "step2": "Collaborateur accède",
+        "step3": "Surveillance en cours!"
+      }
+    },
+    "speed": {
+      "title": "Vitesse",
+      "tagline": "Données en temps réel, décisions instantanées",
+      "metrics": {
+        "title": "Métriques en Direct",
+        "description": "Toutes les métriques de productivité sont mises à jour en temps réel. Suivez les performances de votre équipe au moment où elles se produisent."
+      },
+      "alerts": {
+        "title": "Alertes Instantanées",
+        "description": "Recevez des notifications immédiatement quand quelque chose nécessite votre attention. Sans délais, sans surprises en fin de journée."
+      },
+      "labels": {
+        "productivity": "Productivité",
+        "focus": "Concentration",
+        "updating": "Mise à jour en temps réel"
+      }
+    },
+    "adaptability": {
+      "title": "Adaptabilité",
+      "tagline": "Flexible selon les besoins de votre entreprise",
+      "alerts": {
+        "title": "Alertes Personnalisées",
+        "description": "Configurez des alertes spécifiques pour chaque équipe ou collaborateur. Définissez les déclencheurs qui ont du sens pour votre entreprise."
+      },
+      "scoring": {
+        "title": "Notation par Application",
+        "description": "Définissez des scores pour chaque application basés sur les besoins de vos collaborateurs. Pinterest peut être productif pour votre Designer mais pas pour votre Dev."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Payez Seulement Ce Que Vous Utilisez",
+    "subtitle": "Pas de plans fixes, pas de surprises. Vous payez au fur et à mesure que votre équipe grandit.",
+    "model": "Modèle Pay-Per-Use",
+    "modelSubtitle": "Flexibilité totale pour votre entreprise",
+    "price": "2.90",
+    "currency": "$",
+    "period": "/collaborateur/mois",
+    "note": "Facturation mensuelle basée sur l'utilisation réelle",
+    "featuresTitle": "Tout inclus, sans frais cachés:",
+    "features": {
+      "monitoring": "Surveillance complète des activités",
+      "dashboard": "Tableau de bord en temps réel",
+      "alerts": "Alertes personnalisées illimitées",
+      "scoring": "Configuration de notation par app",
+      "reports": "Rapports détaillés",
+      "support": "Support prioritaire",
+      "unlimited": "Pas de limite de collaborateurs",
+      "cancel": "Annulez quand vous voulez"
+    },
+    "examplesTitle": "Exemples de coût mensuel:",
+    "examples": {
+      "collaborators": "collaborateurs",
+      "perMonth": "/mois"
+    },
+    "cta": "Commencer Maintenant",
+    "guarantee": "Essayez gratuitement pendant 14 jours. Sans carte de crédit."
+  },
+  "footer": {
+    "about": "À Propos",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "contact": "Contact",
+    "copyright": "© 2025 DeskTime. Tous droits réservés."
+  }
+}
+

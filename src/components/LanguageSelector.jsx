@@ -11,7 +11,11 @@ const LanguageSelector = () => {
         { code: 'pt', name: 'PT', flag: '🇧🇷' },
         { code: 'en', name: 'EN', flag: '🇺🇸' },
         { code: 'es', name: 'ES', flag: '🇪🇸' },
-        { code: 'id', name: 'ID', flag: '🇮🇩' }
+        { code: 'id', name: 'ID', flag: '🇮🇩' },
+        { code: 'fr', name: 'FR', flag: '🇫🇷' },
+        { code: 'hi', name: 'HI', flag: '🇮🇳' },
+        { code: 'ur', name: 'UR', flag: '🇵🇰' },
+        { code: 'bn', name: 'BN', flag: '🇧🇩' }
     ];
 
     const changeLanguage = (lng) => {
